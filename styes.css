@@ -1,0 +1,195 @@
+h1 {
+    font-size: 2em;
+    text-align: center;
+    margin-bottom: 20px;
+}
+#flashcards-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+}
+.controls {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-direction: column; /* stack nav row and custom button */
+}
+.nav-controls {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.flashcard {
+    width: 300px;
+    height: 200px;
+    border: 2px solid #000;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5em;
+    cursor: pointer;
+    gap: 10px;
+    perspective: 1000px;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+    position: relative; 
+}
+
+.flashcard.flipped {
+    transform: rotate(360deg);
+    z-index: 1;
+}
+
+.back-button, .next-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 1em;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.back-button:hover,
+.next-button:hover {
+    background-color: #45a049;
+}
+
+#custom-word-input, #add-word-button {
+    margin-top: 8px;
+}
+
+#custom-word-input {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+
+#add-word-button {
+    background-color: rgb(0, 89, 255);
+    color: white;
+    padding: 8px 12px;
+    margin-left: 6px;
+    align-items: center;
+    display: flex;
+    border: none;
+    border-radius: 5px;
+    justify-content: center;
+}
+
+.custom-mode-message {
+    margin-top: 10px;
+    font-style: italic;
+    text-align: center;
+}
+#add-word-button:hover {
+    background-color: royalblue;
+}
+
+.custom-word-container {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.custom-mode {
+    margin-top: 6px;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 1em;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    justify-content: center;
+    flex-direction: row;
+}
+.custom-mode:hover {
+    background-color: peachpuff;
+}
+#batch-editor {
+    margin-top: 20px;
+    width: 90%;
+    max-width: 600px;
+}
+
+#batch-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#batch-table th, #batch-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+#batch-table input[type="text"] {
+    width: 100%;
+    padding: 6px;
+    box-sizing: border-box;
+}
+
+.batch-controls {
+    margin-top: 10px;
+    display: flex;
+    gap: 8px;
+}
+
+#batch-delete{
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+#edit-all-button {
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+#batch-add-row {
+    background-color: rgb(0, 98, 128);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+#batch-save {
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+#batch-cancel {
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+}

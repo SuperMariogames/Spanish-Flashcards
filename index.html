@@ -1,0 +1,53 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styes.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Spanish Flashcards</h1>
+    <div id="flashcards-container">
+
+        <div onclick="this.classList.toggle('flipped')" id="flashcard" class="flashcard"> </div>
+        <div class="controls">
+            <div class="nav-controls">
+                <button class="back-button">Back</button>
+                <button class="next-button">Next</button>
+            </div>
+            <button class="custom-mode" onclick="this.classList.toggle('custom-mode-active')">Custom Mode</button>
+            <!-- <button id="edit-all-button">Edit All</button> -->
+            <!-- <button id="batch-delete">Delete All</button> -->
+        </div>
+    </div>
+   <div class="custom-word-container">
+   <input type="text" name="" id="custom-word-input" placeholder="Add your own word">
+   <button id="add-word-button" type="submit">Add Word</button>
+   </div>
+   <center>
+   <form>
+       <input name="file" type="file" title="Upload your flashcards file" multiple accept="excel/*,.csv" />
+       <button type="submit">Upload</button>
+   </form>
+   </center>
+   <!-- Batch editor for multiple question/answer rows -->
+   <!-- <div id="batch-editor" style="display:none;">
+       <h2>Batch Edit Flashcards</h2>
+       <table id="batch-table">
+           <thead>
+               <tr><th>Spanish</th><th>English</th><th></th></tr>
+           </thead>
+           <tbody id="batch-tbody">
+               <!-- rows added dynamically -->
+           <!-- </tbody>
+       </table>
+       <div class="batch-controls">
+           <button id="batch-add-row">Add Row</button>
+           <button id="batch-save">Save All</button>
+           <button id="batch-cancel">Cancel</button>
+       </div>
+   </div> -->
+
+    <script src="script.js"></script>
+</body>
+</html>
